@@ -16,8 +16,8 @@ layout: default
 
 # The remains of 2026
 
-There **might** be an in-person-only meetup at c-base on Tuesday
-December 8th. There **will be** an Emacs assembly at the [40c3]. There
+There **will be** an in-person-only meetup at c-base on Tuesday
+December 8th, and there **will be** an Emacs assembly at the [40c3]. There
 will be **no** official meetup on Wednesday December 30th.
 
 
