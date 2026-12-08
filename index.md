@@ -16,9 +16,8 @@ layout: default
 
 # The remains of 2026
 
-There **will be** an in-person-only meetup at c-base on Tuesday
-December 8th, and there **will be** an Emacs assembly at the [40c3]. There
-will be **no** official meetup on Wednesday December 30th.
+There **will be** an Emacs assembly at the [40c3]. There will be
+**no** official meetup on Wednesday December 30th.
 
 
 ### Location
@@ -61,7 +60,7 @@ Non-public contact via email: [organizers email][contact]
 
 [Calendar subscription link](https://emacs-berlin.org/calendar.ics)
 
-* Tuesday, December 8th 2026 (in-person-only, maybe)
+* December 27th – December 30th assembly at the [40c3]
 * No December meetup on the 30th
 * Wednesday, January 27th 2027
 * Wednesday, February 24th 2027
