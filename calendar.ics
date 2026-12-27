@@ -51,5 +51,6 @@ LOCATION:https://bbb.emacsverse.org/rooms/emacs-berlin/join/
 DESCRIPTION:c-base\, Rungestraße 20\, 10179 Berlin\, https://www.openstree
  tmap.org/node/260050809
 RRULE:FREQ=MONTHLY;BYDAY=WE;BYSETPOS=-1
+EXDATE:20261230T190000
 END:VEVENT
 END:VCALENDAR
