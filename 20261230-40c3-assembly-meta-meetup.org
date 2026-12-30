@@ -1,0 +1,38 @@
+#+options: toc:nil num:nil
+* Lisp and Emacs Assembly Meta Meetup
+[2026-12-30 Wed 13:00] Ricardo, Omid, Fabian, Felipe, Felix, Bosul,
+Conni, Nutcase, Antonio, Til
+
+** Emacs assembly requested 4 seats, could have been more
+** Lisp assembly: same situation, too small room
+But they had an adjacent assembly that they shared tables with
+sometimes.
+** Registration with tickets
+Apparently computed with a 0.5 factor to assume the size of an
+assembly. But probably not so strict, if you're a famous name as
+"lisp" or "emacs", you can request a different size regardless.
+** Lot of interest in guix (up to 25 people for one workshop)
+** Possible to expand workshops to the self-organized spaces
+Quick booking.
+** Felipe: those spaces maybe not ideal, noisy. Prefer workshop at the tables
+Conclusion: use both appropriately. Spaces for presentation, tables
+for workshops.
+** Fewer interest in the clojure session apparently
+** Length of sessions
+When 2 hours are advertised as we did at the Emacs assembly, some
+people appear late. Better schedule shorter sessions.
+** Make more specific org mode sessions
+E.g. org mode for an agenda, or org mode for publishing, etc.
+** Stay in touch
+** Make a fake schedule soon, with the experience still fresh
+Collect ideas for presentations and workshops. What medium? Wasn't
+decided, just post something in the matrix room.
+** Banner and Stickers!
+** Within c-base habitat? Ok if ok for them, and if enough space
+Is c-base Berlin specific? No, see nix, matrix, fedi.
+
+Could be habitat-less as well.
+** Register new assembly
+DEADLINE: <2027-11-30 Tue>
+** Create a matrix room #assembly-41c3
+On the c-base server, not on matrix.org, to avoid the visibility.
