@@ -1,6 +1,6 @@
 #+options: toc:nil num:nil
 * Lisp and Emacs Assembly Meta Meetup
-[2026-12-30 Wed 13:00] Ricardo, Omid, Fabian, Felipe, Felix, Bosul,
+[2026-12-30 Wed 13:00] Ricardo, Omid, Fabio, Felipe, Felix, Bosul,
 Conni, Nutcase, Antonio, Til
 
 ** Emacs assembly requested 4 seats, could have been more
